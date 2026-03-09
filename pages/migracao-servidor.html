@@ -1,0 +1,505 @@
+﻿<!doctype html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Google Tag Manager -->
+    <script>
+        (function (w, d, s, l, i) {
+            w[l] = w[l] || [];
+            w[l].push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
+            var f = d.getElementsByTagName(s)[0],
+                j = d.createElement(s),
+                dl = l != 'dataLayer' ? '&l=' + l : '';
+            j.async = true;
+            j.src = 'https://www.googletagmanager.com/gtm.js?id=' + i + dl;
+            f.parentNode.insertBefore(j, f);
+        })(window, document, 'script', 'dataLayer', 'GTM-5H8HJGCW');
+    </script>
+
+    <title>Migração de Servidor Segura em Campinas | Suticon</title>
+    <meta name="description"
+        content="Serviço profissional de migração de servidor em Campinas. Transferência de dados sem downtime, 100% de integridade e suporte especializado." />
+    <link rel="canonical" href="https://suticon.com.br/pages/migracao-servidor.html" />
+
+    <!-- AOS Animation -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="/src/output.css" />
+    <link rel="stylesheet" href="/assets/css/global.css" />
+    <link rel="stylesheet" href="/assets/icons/fontawesome/css/all.css" />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="/assets/images/favicon/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="/assets/images/favicon/favicon.svg" />
+    <link rel="shortcut icon" href="/assets/images/favicon/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/assets/images/favicon/apple-touch-icon.png" />
+
+    <style>
+        /* ---- Hero gradient animado ---- */
+        .hero-bg {
+            background: linear-gradient(135deg, #0e7490 0%, #155e75 40%, #1e3a5f 100%);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero-bg::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(ellipse at 70% 50%, rgba(6, 182, 212, 0.18) 0%, transparent 70%);
+        }
+
+        /* ---- Cards de benefícios ---- */
+        .benefit-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .benefit-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 20px 40px rgba(14, 116, 144, 0.15);
+        }
+
+        /* ---- FAQ accordion ---- */
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.35s ease, opacity 0.3s ease;
+            opacity: 0;
+        }
+
+        .faq-answer.open {
+            max-height: 400px;
+            opacity: 1;
+        }
+
+        /* ---- Tech badge ---- */
+        .tech-badge {
+            transition: transform 0.25s, box-shadow 0.25s;
+        }
+
+        .tech-badge:hover {
+            transform: translateY(-4px) scale(1.05);
+            box-shadow: 0 8px 24px rgba(14, 116, 144, 0.2);
+        }
+
+        /* ---- Setas do fluxo ---- */
+        .arrow-down {
+            display: block;
+        }
+
+        .arrow-right {
+            display: none;
+        }
+
+        @media (min-width: 768px) {
+            .arrow-down {
+                display: none;
+            }
+
+            .arrow-right {
+                display: block;
+            }
+        }
+    </style>
+</head>
+
+<body id="page-body"
+    class="bg-gray-50 pt-[var(--navbar-height,0px)] text-gray-900 antialiased transition-padding duration-300">
+
+    <!-- Google Tag Manager (noscript) -->
+    <noscript>
+        <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5H8HJGCW" height="0" width="0"
+            style="display:none;visibility:hidden"></iframe>
+    </noscript>
+
+    <div id="navbar"></div>
+
+    <!-- Hero -->
+    <section class="hero-bg relative flex min-h-[75vh] items-center">
+        <div class="container relative z-10 mx-auto px-6 py-20">
+            <div class="mx-auto grid max-w-7xl items-center gap-14 md:grid-cols-2">
+                <div data-aos="fade-right">
+                    <nav aria-label="breadcrumb" class="mb-6 flex items-center gap-2 text-sm text-cyan-200">
+                        <a href="/pages/servidor.html" class="hover:text-white transition">Servidor</a>
+                        <i class="fas fa-chevron-right text-xs"></i>
+                        <span class="text-white font-medium">Migração de Servidor</span>
+                    </nav>
+                    <h1 class="text-4xl font-extrabold leading-tight text-white md:text-5xl">
+                        Migração de Servidor<br /><span class="text-cyan-300">Sem Downtime</span>
+                    </h1>
+                    <p class="mt-6 text-lg leading-relaxed text-cyan-100 md:text-xl">
+                        Planejamos e executamos a migração completa da sua infraestrutura de servidores
+                        com segurança total, <strong class="text-white">zero interrupção</strong> e suporte
+                        especializado da Suticon.
+                    </p>
+                    <div class="mt-10 flex flex-wrap gap-4">
+                        <button
+                            onclick="abrirWhatsApp('Olá! Vim da página de Migração de Servidor e gostaria de solicitar um orçamento.')"
+                            class="inline-flex cursor-pointer items-center gap-3 rounded-full bg-white px-8 py-4 text-base font-bold shadow-lg transition hover:scale-105 hover:bg-cyan-300">
+                            <i class="fa-brands fa-whatsapp text-xl"></i>
+                            Solicitar Orçamento
+                        </button>
+                    </div>
+                </div>
+
+                <div data-aos="fade-left" data-aos-delay="200" class="hidden md:block">
+                    <div class="relative">
+                        <div class="rounded-3xl border border-white/20 bg-white/10 p-8 shadow-2xl backdrop-blur-md">
+                            <div class="grid grid-cols-2 gap-6">
+                                <div class="rounded-2xl bg-white/10 p-5 text-center">
+                                    <p class="text-4xl font-extrabold text-cyan-300">100%</p>
+                                    <p class="mt-1 text-sm font-medium text-cyan-100">Integridade de Dados</p>
+                                </div>
+                                <div class="rounded-2xl bg-white/10 p-5 text-center">
+                                    <p class="text-4xl font-extrabold text-cyan-300">Zero</p>
+                                    <p class="mt-1 text-sm font-medium text-cyan-100">Downtime</p>
+                                </div>
+                                <div class="rounded-2xl bg-white/10 p-5 text-center">
+                                    <p class="text-4xl font-extrabold text-cyan-300">24/7</p>
+                                    <p class="mt-1 text-sm font-medium text-cyan-100">Monitoramento</p>
+                                </div>
+                                <div class="rounded-2xl bg-white/10 p-5 text-center">
+                                    <p class="text-4xl font-extrabold text-cyan-300">+500</p>
+                                    <p class="mt-1 text-sm font-medium text-cyan-100">Migrações Realizadas</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- O Processo -->
+    <section class="bg-gradient-to-br from-slate-50 to-cyan-50 py-20">
+        <div class="container mx-auto max-w-6xl px-6">
+            <div class="mb-14 text-center">
+                <h2 data-aos="fade-up" class="mb-4 text-4xl font-bold text-gray-800">Como Fazemos a Migração</h2>
+                <div class="mx-auto mb-6 h-1 w-24 rounded-full bg-gradient-to-r from-cyan-500 to-blue-600"></div>
+            </div>
+            <div class="flex flex-col items-stretch gap-4 md:flex-row md:items-center md:gap-0">
+                <div data-aos="fade-up" data-aos-delay="0"
+                    class="flex-1 rounded-2xl bg-white p-7 shadow-lg text-center">
+                    <div
+                        class="mx-auto mb-4 flex h-12 w-12 items-center justify-center rounded-full bg-cyan-600 text-xl font-bold text-white shadow">
+                        1</div>
+                    <h3 class="mb-2 font-bold text-gray-800">Auditoria</h3>
+                    <p class="text-sm text-gray-600">Mapeamos toda a infraestrutura atual: servidores, dados, aplicações
+                        e dependências.</p>
+                </div>
+                <div class="flex items-center justify-center shrink-0" style="padding:0 0.5rem">
+                    <i class="arrow-down fas fa-chevron-down text-cyan-400 text-xl"></i>
+                    <i class="arrow-right fas fa-chevron-right text-cyan-400 text-xl"></i>
+                </div>
+                <div data-aos="fade-up" data-aos-delay="100"
+                    class="flex-1 rounded-2xl bg-white p-7 shadow-lg text-center">
+                    <div
+                        class="mx-auto mb-4 flex h-12 w-12 items-center justify-center rounded-full bg-cyan-600 text-xl font-bold text-white shadow">
+                        2</div>
+                    <h3 class="mb-2 font-bold text-gray-800">Planejamento</h3>
+                    <p class="text-sm text-gray-600">Elaboramos um plano detalhado com janelas de manutenção e
+                        estratégia de rollback.</p>
+                </div>
+                <div class="flex items-center justify-center shrink-0" style="padding:0 0.5rem">
+                    <i class="arrow-down fas fa-chevron-down text-cyan-400 text-xl"></i>
+                    <i class="arrow-right fas fa-chevron-right text-cyan-400 text-xl"></i>
+                </div>
+                <div data-aos="fade-up" data-aos-delay="200"
+                    class="flex-1 rounded-2xl bg-white p-7 shadow-lg text-center">
+                    <div
+                        class="mx-auto mb-4 flex h-12 w-12 items-center justify-center rounded-full bg-cyan-600 text-xl font-bold text-white shadow">
+                        3</div>
+                    <h3 class="mb-2 font-bold text-gray-800">Execução</h3>
+                    <p class="text-sm text-gray-600">Execução técnica acompanhada por especialistas com monitoramento em
+                        tempo real.</p>
+                </div>
+                <div class="flex items-center justify-center shrink-0" style="padding:0 0.5rem">
+                    <i class="arrow-down fas fa-chevron-down text-cyan-400 text-xl"></i>
+                    <i class="arrow-right fas fa-chevron-right text-cyan-400 text-xl"></i>
+                </div>
+                <div data-aos="fade-up" data-aos-delay="300"
+                    class="flex-1 rounded-2xl bg-white p-7 shadow-lg text-center">
+                    <div
+                        class="mx-auto mb-4 flex h-12 w-12 items-center justify-center rounded-full bg-emerald-600 text-xl font-bold text-white shadow">
+                        <i class="fas fa-check text-sm"></i>
+                    </div>
+                    <h3 class="mb-2 font-bold text-gray-800">Validação</h3>
+                    <p class="text-sm text-gray-600">Testes rigorosos e entrega de relatório de conclusão para garantir
+                        estabilidade total.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tipos de Migração -->
+    <section class="bg-white py-20">
+        <div class="container mx-auto max-w-6xl px-6">
+            <div class="mb-14 text-center">
+                <h2 data-aos="fade-up" class="mb-4 text-4xl font-bold text-gray-800">Tipos de Migração Especializada
+                </h2>
+                <div class="mx-auto mb-6 h-1 w-24 rounded-full bg-gradient-to-r from-cyan-500 to-blue-600"></div>
+            </div>
+            <div class="grid gap-6 md:grid-cols-2">
+                <div data-aos="fade-right"
+                    class="flex items-start gap-5 rounded-2xl border border-gray-100 p-6 shadow-sm hover:shadow-md transition">
+                    <div
+                        class="flex h-12 w-12 flex-shrink-0 items-center justify-center rounded-xl bg-cyan-100 text-cyan-600">
+                        <i class="fas fa-microchip text-xl"></i>
+                    </div>
+                    <div>
+                        <h3 class="mb-1 font-bold text-gray-800">Físico para Virtual (P2V)</h3>
+                        <p class="text-sm text-gray-600">Migramos seus servidores físicos antigos para infraestruturas
+                            virtualizadas modernas, reduzindo custos e aumentando a vida útil dos sistemas.</p>
+                    </div>
+                </div>
+                <div data-aos="fade-left"
+                    class="flex items-start gap-5 rounded-2xl border border-gray-100 p-6 shadow-sm hover:shadow-md transition">
+                    <div
+                        class="flex h-12 w-12 flex-shrink-0 items-center justify-center rounded-xl bg-blue-100 text-blue-600">
+                        <i class="fas fa-cloud-upload-alt text-xl"></i>
+                    </div>
+                    <div>
+                        <h3 class="mb-1 font-bold text-gray-800">Migração para Nuvem</h3>
+                        <p class="text-sm text-gray-600">Transição segura da sua infraestrutura local (on-premise) para
+                            a nuvem pública (AWS, Azure, Google Cloud) ou privada.</p>
+                    </div>
+                </div>
+                <div data-aos="fade-right"
+                    class="flex items-start gap-5 rounded-2xl border border-gray-100 p-6 shadow-sm hover:shadow-md transition">
+                    <div
+                        class="flex h-12 w-12 flex-shrink-0 items-center justify-center rounded-xl bg-purple-100 text-purple-600">
+                        <i class="fas fa-database text-xl"></i>
+                    </div>
+                    <div>
+                        <h3 class="mb-1 font-bold text-gray-800">Migração de Dados e E-mails</h3>
+                        <p class="text-sm text-gray-600">Transferência de grandes volumes de bancos de dados, arquivos e
+                            servidores de e-mail (Exchange, Google Workspace, M365).</p>
+                    </div>
+                </div>
+                <div data-aos="fade-left"
+                    class="flex items-start gap-5 rounded-2xl border border-gray-100 p-6 shadow-sm hover:shadow-md transition">
+                    <div
+                        class="flex h-12 w-12 flex-shrink-0 items-center justify-center rounded-xl bg-emerald-100 text-emerald-600">
+                        <i class="fas fa-exchange-alt text-xl"></i>
+                    </div>
+                    <div>
+                        <h3 class="mb-1 font-bold text-gray-800">V2V (Virtual to Virtual)</h3>
+                        <p class="text-sm text-gray-600">Migre suas máquinas virtuais entre diferentes hipervisores (ex:
+                            VMware para Proxmox ou Hyper-V) com total integridade.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tecnologias -->
+    <section class="bg-gray-50 py-20">
+        <div class="container mx-auto max-w-6xl px-6">
+            <div class="mb-14 text-center">
+                <h2 data-aos="fade-up" class="mb-4 text-4xl font-bold text-gray-800">Tecnologias e Ferramentas</h2>
+                <div class="mx-auto mb-6 h-1 w-24 rounded-full bg-gradient-to-r from-cyan-500 to-blue-600"></div>
+            </div>
+            <div class="grid grid-cols-2 gap-6 md:grid-cols-4">
+                <div class="tech-badge flex flex-col items-center gap-3 rounded-2xl bg-white p-6 shadow-sm">
+                    <i class="fas fa-shield-alt text-3xl text-cyan-600"></i>
+                    <p class="font-bold text-gray-800">Veeam</p>
+                </div>
+                <div class="tech-badge flex flex-col items-center gap-3 rounded-2xl bg-white p-6 shadow-sm">
+                    <i class="fas fa-layer-group text-3xl text-blue-600"></i>
+                    <p class="font-bold text-gray-800">VMware</p>
+                </div>
+                <div class="tech-badge flex flex-col items-center gap-3 rounded-2xl bg-white p-6 shadow-sm">
+                    <i class="fab fa-microsoft text-3xl text-sky-600"></i>
+                    <p class="font-bold text-gray-800">Azure / M365</p>
+                </div>
+                <div class="tech-badge flex flex-col items-center gap-3 rounded-2xl bg-white p-6 shadow-sm">
+                    <i class="fas fa-server text-3xl text-slate-800"></i>
+                    <p class="font-bold text-gray-800">Proxmox</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefícios -->
+    <section class="bg-white py-20">
+        <div class="container mx-auto max-w-6xl px-6">
+            <div class="mb-14 text-center">
+                <h2 data-aos="fade-up" class="mb-4 text-4xl font-bold text-gray-800">Vantagens Suticon</h2>
+                <div class="mx-auto mb-6 h-1 w-24 rounded-full bg-gradient-to-r from-cyan-500 to-blue-600"></div>
+            </div>
+            <div class="grid gap-8 md:grid-cols-3">
+                <div data-aos="zoom-in"
+                    class="benefit-card rounded-2xl border border-gray-100 bg-white p-8 shadow-lg text-center">
+                    <div
+                        class="mx-auto mb-5 flex h-14 w-14 items-center justify-center rounded-xl bg-gradient-to-br from-blue-500 to-blue-700 shadow-md">
+                        <i class="fas fa-clock text-2xl text-white"></i>
+                    </div>
+                    <h3 class="mb-3 text-xl font-bold text-gray-800">Continuidade</h3>
+                    <p class="text-sm text-gray-600 leading-relaxed">Migrações planejadas fora do horário comercial para
+                        manter sua empresa operando sempre.</p>
+                </div>
+                <div data-aos="zoom-in" data-aos-delay="150"
+                    class="benefit-card rounded-2xl border border-gray-100 bg-white p-8 shadow-lg text-center">
+                    <div
+                        class="mx-auto mb-5 flex h-14 w-14 items-center justify-center rounded-xl bg-gradient-to-br from-blue-500 to-blue-700 shadow-md">
+                        <i class="fas fa-lock text-2xl text-white"></i>
+                    </div>
+                    <h3 class="mb-3 text-xl font-bold text-gray-800">Segurança</h3>
+                    <p class="text-sm text-gray-600 leading-relaxed">Criptografia de ponta a ponta e redundância total
+                        durante todo o processo de transferência.</p>
+                </div>
+                <div data-aos="zoom-in" data-aos-delay="300"
+                    class="benefit-card rounded-2xl border border-gray-100 bg-white p-8 shadow-lg text-center">
+                    <div
+                        class="mx-auto mb-5 flex h-14 w-14 items-center justify-center rounded-xl bg-gradient-to-br from-blue-500 to-blue-700 shadow-md">
+                        <i class="fas fa-headset text-2xl text-white"></i>
+                    </div>
+                    <h3 class="mb-3 text-xl font-bold text-gray-800">Suporte 30 Dias</h3>
+                    <p class="text-sm text-gray-600 leading-relaxed">Acompanhamento pós-migração para garantir que tudo
+                        continue funcionando perfeitamente.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="bg-gray-50 py-20">
+        <div class="container mx-auto max-w-4xl px-6">
+            <div class="mb-14 text-center">
+                <h2 data-aos="fade-up" class="mb-4 text-4xl font-bold text-gray-800">Perguntas Frequentes</h2>
+                <div class="mx-auto mb-6 h-1 w-24 rounded-full bg-gradient-to-r from-cyan-500 to-blue-600"></div>
+            </div>
+            <div class="space-y-4">
+                <div class="faq-item rounded-2xl border border-gray-200 bg-white shadow-sm overflow-hidden">
+                    <button
+                        class="faq-toggle flex w-full items-center justify-between px-6 py-5 text-left font-semibold text-gray-800 transition hover:bg-cyan-50">
+                        Quanto tempo dura uma migração?
+                        <i class="fas fa-plus text-cyan-600 transition-transform"></i>
+                    </button>
+                    <div class="faq-answer px-6 pb-5 text-gray-600 text-sm">
+                        O tempo varia conforme o volume de dados e complexidade, mas para a maioria das PMEs, a
+                        transição técnica é concluída em uma única janela de manutenção (uma noite ou final de semana).
+                    </div>
+                </div>
+                <div class="faq-item rounded-2xl border border-gray-200 bg-white shadow-sm overflow-hidden">
+                    <button
+                        class="faq-toggle flex w-full items-center justify-between px-6 py-5 text-left font-semibold text-gray-800 transition hover:bg-cyan-50">
+                        Existe risco de perda de dados?
+                        <i class="fas fa-plus text-cyan-600 transition-transform"></i>
+                    </button>
+                    <div class="faq-answer px-6 pb-5 text-gray-600 text-sm">
+                        Com a Suticon, o risco é zero. Realizamos um backup completo e íntegro (com verificação) antes
+                        de qualquer movimentação, além de mantermos o servidor antigo ativo até a validação final.
+                    </div>
+                </div>
+                <div class="faq-item rounded-2xl border border-gray-200 bg-white shadow-sm overflow-hidden">
+                    <button
+                        class="faq-toggle flex w-full items-center justify-between px-6 py-5 text-left font-semibold text-gray-800 transition hover:bg-cyan-50">
+                        Meus sistemas ficarão fora do ar?
+                        <i class="fas fa-plus text-cyan-600 transition-transform"></i>
+                    </button>
+                    <div class="faq-answer px-6 pb-5 text-gray-600 text-sm">
+                        Nossa metodologia foca no Zero Downtime. As sincronizações de dados ocorrem em segundo plano e
+                        apenas a virada final é feita de forma ultra rápida, geralmente imperceptível para os usuários.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Formulário -->
+    <section class="bg-white py-20" id="contact-form">
+        <div class="container mx-auto max-w-2xl px-6">
+            <div class="mb-10 text-center">
+                <h2 class="mb-2 text-3xl font-bold text-gray-800">Solicitar Orçamento de Migração</h2>
+                <p class="text-gray-600">Preencha os campos abaixo e receba uma análise preliminar gratuita.</p>
+            </div>
+            <form class="space-y-6" method="POST" action="/assets/php/enviar-contato.php" novalidate>
+                <input type="text" name="website" class="hidden" tabindex="-1" autocomplete="off" />
+                <input type="hidden" name="tempo_form" value="" />
+                <script>document.querySelector('[name="tempo_form"]').value = Date.now();</script>
+                <div class="grid gap-5 sm:grid-cols-2">
+                    <input type="text" name="nome" placeholder="Nome completo *" required
+                        class="w-full rounded-xl border border-gray-300 px-5 py-4 text-base focus:border-cyan-600 focus:ring-4 focus:ring-cyan-500/20" />
+                    <input type="text" name="company" placeholder="Empresa *"
+                        class="w-full rounded-xl border border-gray-300 px-5 py-4 text-base focus:border-cyan-600 focus:ring-4 focus:ring-cyan-500/20" />
+                </div>
+                <div class="grid gap-5 sm:grid-cols-2">
+                    <input type="tel" name="telefone" placeholder="(19) 99999-9999 *" required
+                        class="w-full rounded-xl border border-gray-300 px-5 py-4 text-base focus:border-cyan-600 focus:ring-4 focus:ring-cyan-500/20" />
+                    <input type="email" name="email" placeholder="E-mail corporativo *" required
+                        class="w-full rounded-xl border border-gray-300 px-5 py-4 text-base focus:border-cyan-600 focus:ring-4 focus:ring-cyan-500/20" />
+                </div>
+                <textarea name="mensagem" rows="5"
+                    placeholder="Conte-nos sobre seus servidores atuais e para onde deseja migrar..." required
+                    class="w-full resize-none rounded-xl border border-gray-300 px-5 py-4 text-base focus:border-cyan-600 focus:ring-4 focus:ring-cyan-500/20"></textarea>
+                <button type="submit"
+                    class="flex w-full items-center justify-center gap-3 rounded-full bg-gradient-to-r from-cyan-600 to-cyan-700 px-8 py-5 text-lg font-bold text-white shadow-lg hover:scale-105 transition">
+                    <span>Enviar Solicitação</span>
+                    <i class="fas fa-paper-plane"></i>
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="bg-gradient-to-r from-cyan-700 to-blue-800 py-20">
+        <div class="container mx-auto max-w-4xl px-6 text-center text-white">
+            <h2 data-aos="fade-up" class="mb-4 text-4xl font-extrabold">Migração Sem Stress é com a Suticon</h2>
+            <p data-aos="fade-up" data-aos-delay="100" class="mb-10 text-lg text-cyan-100">Fale hoje mesmo com um
+                consultor técnico.</p>
+            <button onclick="abrirWhatsApp('Olá! Vim da página de Migração e preciso de ajuda com meus servidores.')"
+                class="inline-flex cursor-pointer items-center gap-3 rounded-full bg-white px-8 py-4 text-base font-bold text-cyan-700 shadow-lg hover:scale-105 transition">
+                <i class="fa-brands fa-whatsapp text-xl text-green-500"></i>
+                Chamar Especialista
+            </button>
+        </div>
+    </section>
+
+    <div id="wpp-widget"></div>
+    <div id="footer"></div>
+
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="text-center">
+            <img src="/assets/images/logo_suticon.png" alt="SUTICON" class="mx-auto mb-8 w-48 sm:w-64 lg:w-80" />
+            <div class="progress-container">
+                <div id="progress-bar" class="progress-bar"></div>
+            </div>
+            <div id="progress-text" class="progress-text">0%</div>
+        </div>
+    </div>
+
+    <link rel="stylesheet" href="/assets/css/preloader.css" />
+    <script src="/assets/js/preloader.js" defer></script>
+    <script src="/assets/js/cookies-global.js" defer></script>
+    <script src="/assets/js/main.js"></script>
+    <script src="/assets/js/menu-mobile.js"></script>
+
+    <script>
+        AOS.init({ once: true, duration: 700, easing: 'ease-out-cubic' });
+
+        // FAQ Toggle
+        document.querySelectorAll('.faq-toggle').forEach(btn => {
+            btn.addEventListener('click', () => {
+                const answer = btn.nextElementSibling;
+                const icon = btn.querySelector('i');
+                const isOpen = answer.classList.contains('open');
+
+                document.querySelectorAll('.faq-answer').forEach(a => a.classList.remove('open'));
+                document.querySelectorAll('.faq-toggle i').forEach(i => i.classList.replace('fa-minus', 'fa-plus'));
+
+                if (!isOpen) {
+                    answer.classList.add('open');
+                    icon.classList.replace('fa-plus', 'fa-minus');
+                }
+            });
+        });
+    </script>
+</body>
+
+</html>

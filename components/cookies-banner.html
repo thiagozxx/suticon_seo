@@ -1,0 +1,123 @@
+<script src="https://cdn.tailwindcss.com"></script>
+
+<div id="cookie-banner"
+  class="fixed bottom-6 left-6 z-[9999] hidden w-[calc(100%-3rem)] max-w-md overflow-hidden rounded-2xl border border-white/20 bg-slate-900/80 p-6 shadow-2xl backdrop-blur-xl transition-all duration-500 sm:w-full md:p-8 transform translate-y-10 opacity-0"
+  style="display: none;">
+  <div class="flex flex-col gap-6">
+    <div class="flex items-start gap-4">
+      <div
+        class="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl">
+        <img src="/assets/images/favicon/favicon.svg" alt="">
+      </div>
+      <div>
+        <h3 class="text-lg font-bold text-white">Privacidade e Cookies</h3>
+        <p class="mt-1 text-sm leading-relaxed text-slate-300">
+          Utilizamos cookies para personalizar sua experiência e analisar nosso tráfego.
+          Ao continuar, você concorda com nossa
+          <a href="/pages/politica-privacidade.html"
+            class="text-cyan-400 underline decoration-cyan-400/30 underline-offset-4 transition hover:text-cyan-300">Política
+            de Privacidade</a>.
+        </p>
+      </div>
+    </div>
+
+    <div class="flex flex-col gap-3 sm:flex-row sm:items-center">
+      <button id="cookie-accept"
+        class="flex-1 rounded-xl bg-gradient-to-r from-cyan-600 to-blue-600 px-6 py-3.5 text-sm font-bold text-white shadow-lg shadow-cyan-900/20 transition hover:scale-[1.02] hover:shadow-cyan-500/30 active:scale-95">
+        Aceitar Tudo
+      </button>
+      <div class="flex flex-1 gap-3">
+        <button id="cookie-config"
+          class="flex-1 rounded-xl bg-white/10 px-4 py-3.5 text-sm font-semibold text-white backdrop-blur-sm transition hover:bg-white/20 active:scale-95">
+          Configurar
+        </button>
+        <button id="cookie-reject"
+          class="flex-1 rounded-xl bg-slate-800 px-4 py-3.5 text-sm font-semibold text-slate-400 transition hover:bg-slate-700 hover:text-white active:scale-95">
+          Recusar
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div id="cookie-modal"
+  class="fixed inset-0 z-[10000] flex hidden items-center justify-center bg-slate-950/60 p-4 backdrop-blur-md"
+  style="display: none;">
+  <div
+    class="animate-in fade-in zoom-in w-full max-w-lg rounded-3xl border border-white/10 bg-slate-900 p-8 shadow-2xl duration-300">
+    <div class="mb-8 flex items-center gap-4">
+      <div class="flex h-12 w-12 items-center justify-center rounded-xl bg-cyan-500/10 text-cyan-500">
+        <i class="fas fa-sliders-h text-xl"></i>
+      </div>
+      <div>
+        <h3 class="text-2xl font-bold text-white">Preferências</h3>
+        <p class="text-sm text-slate-400">Personalize sua experiência de navegação</p>
+      </div>
+    </div>
+
+    <div class="space-y-6">
+      <div class="group flex items-center justify-between rounded-2xl bg-white/5 p-4 transition hover:bg-white/10">
+        <div class="max-w-[80%]">
+          <p class="font-bold text-white">Cookies Essenciais</p>
+          <p class="text-xs leading-relaxed text-slate-400 mt-1">
+            Necessários para o funcionamento básico do site e segurança.
+          </p>
+        </div>
+        <span
+          class="rounded-lg bg-emerald-500/10 px-3 py-1 text-[10px] font-bold uppercase tracking-wider text-emerald-500">Ativo</span>
+      </div>
+
+      <div class="group flex items-center justify-between rounded-2xl bg-white/5 p-4 transition hover:bg-white/10">
+        <div class="max-w-[80%]">
+          <p class="font-bold text-white">Análise e Marketing</p>
+          <p class="text-xs leading-relaxed text-slate-400 mt-1">
+            Permite medir o tráfego e oferecer conteúdo personalizado baseado em seus interesses.
+          </p>
+        </div>
+        <label class="relative inline-flex cursor-pointer items-center">
+          <input type="checkbox" id="analytics-toggle" class="peer sr-only" checked />
+          <div
+            class="peer h-6 w-11 rounded-full bg-slate-700 transition-all after:absolute after:left-[2px] after:top-[2px] after:h-5 after:w-5 after:rounded-full after:border after:border-gray-300 after:bg-white after:transition-all after:content-[''] peer-checked:bg-cyan-600 peer-checked:after:translate-x-full peer-checked:after:border-white">
+          </div>
+        </label>
+      </div>
+    </div>
+
+    <div class="mt-10 flex flex-col gap-3 sm:flex-row">
+      <button id="cookie-save"
+        class="flex-1 rounded-xl bg-cyan-600 px-6 py-4 text-sm font-bold text-white transition hover:bg-cyan-500 active:scale-95">
+        Salvar Preferências
+      </button>
+      <button id="cookie-close"
+        class="rounded-xl bg-slate-800 px-6 py-4 text-sm font-bold text-slate-400 transition hover:bg-slate-700 hover:text-white active:scale-95">
+        Cancelar
+      </button>
+    </div>
+  </div>
+</div>
+
+<style>
+  #cookie-banner.visible {
+    display: block !important;
+    opacity: 1 !important;
+    transform: translateY(0) scale(1) !important;
+    animation: cookieSlideUp 0.6s cubic-bezier(0.16, 1, 0.3, 1) forwards !important;
+  }
+
+  #cookie-modal:not(.hidden) {
+    display: flex !important;
+    opacity: 1 !important;
+  }
+
+  @keyframes cookieSlideUp {
+    from {
+      opacity: 0;
+      transform: translateY(30px) scale(0.95);
+    }
+
+    to {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+    }
+  }
+</style>

@@ -1,0 +1,306 @@
+<nav id="main-nav"
+    class="fixed top-0 left-0 z-50 w-full border-b border-gray-200 bg-white shadow-md transition-colors duration-300 md:bg-white/80 md:backdrop-blur-md">
+    <div class="mx-auto flex max-w-screen-xl items-center justify-between p-4">
+        <a href="/index.html" class="flex items-center space-x-3 rtl:space-x-reverse" aria-label="Voltar para Home">
+            <img src="/assets/images/logo_suticon.png" class="h-12" alt="Logo SUTICON" loading="eager" />
+        </a>
+
+        <button id="open-menu" class="focus:outline-none md:hidden" aria-label="Abrir menu" aria-expanded="false">
+            <svg class="h-6 w-6 text-gray-900" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
+            </svg>
+        </button>
+
+        <ul class="hidden space-x-4 font-medium text-cyan-900 md:flex" role="menubar">
+
+            <li class="group relative overflow-hidden" role="none">
+                <a href="/index.html" class="nav-link relative block pb-1 transition-colors hover:text-cyan-600"
+                    role="menuitem">
+                    Home
+                    <span
+                        class="nav-underline absolute bottom-0 left-1/2 h-0.5 w-full -translate-x-1/2 scale-x-0 bg-cyan-600 transition-transform duration-300 ease-out group-hover:scale-x-100"></span>
+                </a>
+            </li>
+
+            <li class="group relative overflow-hidden" role="none">
+                <a href="/pages/sobre.html" class="nav-link relative block pb-1 transition-colors hover:text-cyan-600"
+                    role="menuitem">
+                    Sobre
+                    <span
+                        class="nav-underline absolute bottom-0 left-1/2 h-0.5 w-full -translate-x-1/2 scale-x-0 bg-cyan-600 transition-transform duration-300 ease-out group-hover:scale-x-100"></span>
+                </a>
+            </li>
+
+            <li class="group has-submenu relative" role="none">
+                <a href="javascript:void(0);" class="nav-link flex items-center transition hover:text-cyan-600"
+                    aria-haspopup="true" aria-expanded="false" role="menuitem">
+                    Serviços
+                    <svg class="ml-2 h-4 w-4 transform transition-transform group-hover:rotate-180"
+                        xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                    </svg>
+                </a>
+                <ul class="absolute left-0 top-full z-10 hidden w-52 space-y-1 rounded-xl border border-gray-100 bg-white py-2 shadow-xl transition-all duration-300 group-hover:block"
+                    role="menu" aria-label="Submenu Serviços">
+                    <li role="none"><a href="/pages/helpdesk.html"
+                            class="nav-link flex items-center gap-2 px-4 py-2.5 text-sm transition hover:bg-cyan-50 hover:text-cyan-700"
+                            role="menuitem">Help Desk</a></li>
+                    <li role="none"><a href="/pages/antivirus.html"
+                            class="nav-link flex items-center gap-2 px-4 py-2.5 text-sm transition hover:bg-cyan-50 hover:text-cyan-700"
+                            role="menuitem">Antivírus / Endpoint</a>
+                    </li>
+                    <li role="none"><a href="/pages/infraestrutura-rede.html"
+                            class="nav-link flex items-center gap-2 px-4 py-2.5 text-sm transition hover:bg-cyan-50 hover:text-cyan-700"
+                            role="menuitem">Infraestrutura</a>
+                    </li>
+                    <li role="none" class="group/srv relative">
+                        <a href="/pages/servidor.html"
+                            class="nav-link flex items-center justify-between gap-2 px-4 py-2.5 text-sm transition hover:bg-cyan-50 hover:text-cyan-700"
+                            role="menuitem">
+                            <span class="flex items-center gap-2">Servidor</span>
+                            <svg class="h-3 w-3 -rotate-90 text-gray-400" fill="none" stroke="currentColor"
+                                viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M19 9l-7 7-7-7" />
+                            </svg>
+                        </a>
+                        <ul
+                            class="absolute left-full top-0 z-20 hidden w-52 space-y-1 rounded-xl border border-gray-100 bg-white py-2 shadow-xl group-hover/srv:block">
+                            <li role="none"><a href="/pages/servidorvirtual.html"
+                                    class="nav-link flex items-center gap-2 px-4 py-2.5 text-sm transition hover:bg-cyan-50 hover:text-cyan-700"
+                                    role="menuitem">Servidor
+                                    Virtualizado</a></li>
+                            <li role="none"><a href="/pages/vps.html"
+                                    class="nav-link flex items-center gap-2 px-4 py-2.5 text-sm transition hover:bg-cyan-50 hover:text-cyan-700"
+                                    role="menuitem">VPS</a></li>
+                            <li role="none"><a href="/pages/migracao-servidor.html"
+                                    class="nav-link flex items-center gap-2 px-4 py-2.5 text-sm transition hover:bg-cyan-50 hover:text-cyan-700"
+                                    role="menuitem">Migração de
+                                    Servidor</a></li>
+                        </ul>
+                    </li>
+                    <li role="none"><a href="/pages/firewall.html"
+                            class="nav-link flex items-center gap-2 px-4 py-2.5 text-sm transition hover:bg-cyan-50 hover:text-cyan-700"
+                            role="menuitem">Firewall</a></li>
+                    <li role="none"><a href="/pages/backupemnuvem.html"
+                            class="nav-link flex items-center gap-2 px-4 py-2.5 text-sm transition hover:bg-cyan-50 hover:text-cyan-700"
+                            role="menuitem">Backup em Nuvem</a></li>
+                </ul>
+            </li>
+
+            <li class="group relative overflow-hidden" role="none">
+                <a href="/pages/projetosespeciais.html"
+                    class="nav-link relative block pb-1 transition-colors hover:text-cyan-600" role="menuitem">
+                    Projetos Especiais
+                    <span
+                        class="nav-underline absolute bottom-0 left-1/2 h-0.5 w-full -translate-x-1/2 scale-x-0 bg-cyan-600 transition-transform duration-300 ease-out group-hover:scale-x-100"></span>
+                </a>
+            </li>
+
+            <li class="group relative overflow-hidden" role="none">
+                <a href="/pages/equipe.html" class="nav-link relative block pb-1 transition-colors hover:text-cyan-600"
+                    role="menuitem">
+                    Equipe
+                    <span
+                        class="nav-underline absolute bottom-0 left-1/2 h-0.5 w-full -translate-x-1/2 scale-x-0 bg-cyan-600 transition-transform duration-300 ease-out group-hover:scale-x-100"></span>
+                </a>
+            </li>
+
+            <li class="group relative overflow-hidden" role="none">
+                <a href="/pages/contato.html" class="nav-link relative block pb-1 transition-colors hover:text-cyan-600"
+                    role="menuitem">
+                    Contato
+                    <span
+                        class="nav-underline absolute bottom-0 left-1/2 h-0.5 w-full -translate-x-1/2 scale-x-0 bg-cyan-600 transition-transform duration-300 ease-out group-hover:scale-x-100"></span>
+                </a>
+            </li>
+
+            <li class="group has-submenu relative" role="none">
+                <a href="javascript:void(0);" class="flex items-center transition hover:text-cyan-600"
+                    aria-haspopup="true" aria-expanded="false" role="menuitem">
+                    Mais
+                    <svg class="ml-2 h-4 w-4 transition-transform group-hover:rotate-180" fill="none"
+                        stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+                    </svg>
+                </a>
+                <ul class="absolute left-0 top-full z-10 hidden w-40 rounded-xl border border-gray-100 bg-white py-2 shadow-xl transition-all duration-300 group-hover:block"
+                    role="menu">
+                    <li role="none"><a href="https://blog.suticon.com.br/"
+                            class="flex items-center gap-2 px-4 py-2.5 text-sm hover:bg-cyan-50 hover:text-cyan-700"
+                            target="_blank" rel="noopener" role="menuitem">Blog</a></li>
+                    <li role="none"><a href="/loja/index.html"
+                            class="flex items-center gap-2 px-4 py-2.5 text-sm hover:bg-cyan-50 hover:text-cyan-700"
+                            role="menuitem">Loja</a></li>
+                    <li class="group relative overflow-hidden" role="none">
+                        <a href="/catalogo/"
+                            class="flex items-center gap-2 px-4 py-2.5 text-sm hover:bg-cyan-50 hover:text-cyan-700"
+                            role="menuitem">
+                            Catálogo
+                        </a>
+                    </li>
+                    <li role="none"><a href="/apps"
+                            class="flex items-center gap-2 px-4 py-2.5 text-sm hover:bg-cyan-50 hover:text-cyan-700"
+                            role="menuitem">Apps</a></li>
+                </ul>
+            </li>
+
+        </ul>
+
+        <a href="https://crm.suticon.com.br/"
+            class="hidden transform rounded-full bg-cyan-600 px-6 py-2 text-sm font-semibold text-white shadow-sm transition hover:scale-105 hover:bg-cyan-700 md:block"
+            aria-label="Acessar área do cliente">
+            Área do Cliente
+        </a>
+    </div>
+
+    <div class="off-canvas-overlay fixed inset-0 z-40 hidden bg-black/60 opacity-0 transition-opacity duration-300">
+    </div>
+
+    <div id="mobile-menu" aria-hidden="true"
+        class="fixed inset-y-0 right-0 z-50 h-full w-80 max-w-[320px] translate-x-full transform overflow-y-auto bg-white pb-8 font-medium text-gray-900 shadow-[-4px_0_20px_rgba(0,0,0,0.12)] transition-transform duration-300 ease-in-out">
+
+        <div class="flex items-center justify-between border-b border-gray-100 px-6 py-4">
+            <img src="/assets/images/logo_suticon.png" class="h-9" alt="Logo SUTICON" />
+            <button id="close-menu" class="rounded-full p-2 hover:bg-cyan-50 focus:outline-none"
+                aria-label="Fechar menu">
+                <svg class="h-5 w-5 text-gray-700" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12">
+                    </path>
+                </svg>
+            </button>
+        </div>
+
+        <ul class="flex flex-col p-4 text-gray-800">
+            <li>
+                <a href="/index.html"
+                    class="nav-link flex items-center gap-3 rounded-xl px-4 py-3 text-base font-medium transition hover:bg-cyan-50 hover:text-cyan-700">
+                    <i class="fas fa-home w-5 text-center text-cyan-500"></i>
+                    Home
+                </a>
+            </li>
+            <li>
+                <a href="/pages/sobre.html"
+                    class="nav-link flex items-center gap-3 rounded-xl px-4 py-3 text-base font-medium transition hover:bg-cyan-50 hover:text-cyan-700">
+                    <i class="fas fa-info-circle w-5 text-center text-cyan-500"></i>
+                    Sobre
+                </a>
+            </li>
+            <li>
+                <button id="services-toggle"
+                    class="flex w-full items-center justify-between rounded-xl px-4 py-3 text-left text-base font-medium text-gray-800 transition hover:bg-cyan-50"
+                    aria-expanded="false" aria-label="Expandir menu de serviços">
+                    <span class="flex items-center gap-3">
+                        <i class="fas fa-tools w-5 text-center text-cyan-500"></i>
+                        Serviços
+                    </span>
+                    <svg class="h-4 w-4 text-gray-500 transition-transform" fill="none" stroke="currentColor"
+                        viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                    </svg>
+                </button>
+                <ul id="services-menu" class="overflow-hidden pl-4 text-gray-700" role="menu"
+                    style="max-height: 0; opacity: 0; overflow: hidden; transition: max-height 0.3s ease, opacity 0.3s ease;">
+                    <li role="none"><a href="/pages/helpdesk.html"
+                            class="nav-link flex items-center gap-3 rounded-xl px-4 py-2.5 text-sm transition hover:bg-cyan-50 hover:text-cyan-700"
+                            role="menuitem"><i class="fas fa-headset w-4 text-cyan-400"></i> Help Desk</a></li>
+                    <li role="none"><a href="/pages/antivirus.html"
+                            class="nav-link flex items-center gap-3 rounded-xl px-4 py-2.5 text-sm transition hover:bg-cyan-50 hover:text-cyan-700"
+                            role="menuitem"><i class="fas fa-shield-alt w-4 text-cyan-400"></i> Antivírus / Endpoint</a>
+                    </li>
+                    <li role="none"><a href="/pages/infraestrutura-rede.html"
+                            class="nav-link flex items-center gap-3 rounded-xl px-4 py-2.5 text-sm transition hover:bg-cyan-50 hover:text-cyan-700"
+                            role="menuitem"><i class="fas fa-network-wired w-4 text-cyan-400"></i> Infraestrutura</a>
+                    </li>
+                    <li role="none">
+                        <a href="/pages/servidor.html"
+                            class="nav-link flex items-center gap-3 rounded-xl px-4 py-2.5 text-sm font-semibold transition hover:bg-cyan-50 hover:text-cyan-700"
+                            role="menuitem"><i class="fas fa-server w-4 text-cyan-400"></i> Servidor</a>
+                        <ul class="pl-6 space-y-0.5">
+                            <li role="none"><a href="/pages/servidorvirtual.html"
+                                    class="nav-link flex items-center gap-3 rounded-xl px-4 py-2 text-sm transition hover:bg-cyan-50 hover:text-cyan-700"
+                                    role="menuitem"><i class="fas fa-cubes w-4 text-cyan-400"></i> Servidor
+                                    Virtualizado</a></li>
+                            <li role="none"><a href="/pages/vps.html"
+                                    class="nav-link flex items-center gap-3 rounded-xl px-4 py-2 text-sm transition hover:bg-cyan-50 hover:text-cyan-700"
+                                    role="menuitem"><i class="fas fa-cloud w-4 text-cyan-400"></i> VPS</a></li>
+                            <li role="none"><a href="/pages/migracao-servidor.html"
+                                    class="nav-link flex items-center gap-3 rounded-xl px-4 py-2 text-sm transition hover:bg-cyan-50 hover:text-cyan-700"
+                                    role="menuitem"><i class="fas fa-exchange-alt w-4 text-cyan-400"></i> Migração de
+                                    Servidor</a></li>
+                        </ul>
+                    </li>
+                    <li role="none"><a href="/pages/firewall.html"
+                            class="nav-link flex items-center gap-3 rounded-xl px-4 py-2.5 text-sm transition hover:bg-cyan-50 hover:text-cyan-700"
+                            role="menuitem"><i class="fas fa-shield w-4 text-cyan-400"></i> Firewall</a></li>
+                    <li role="none"><a href="/pages/backupemnuvem.html"
+                            class="nav-link flex items-center gap-3 rounded-xl px-4 py-2.5 text-sm transition hover:bg-cyan-50 hover:text-cyan-700"
+                            role="menuitem"><i class="fas fa-cloud-upload-alt w-4 text-cyan-400"></i> Backup em
+                            Nuvem</a></li>
+                </ul>
+            </li>
+            <li>
+                <a href="/pages/projetosespeciais.html"
+                    class="nav-link flex items-center gap-3 rounded-xl px-4 py-3 text-base font-medium transition hover:bg-cyan-50 hover:text-cyan-700">
+                    <i class="fas fa-project-diagram w-5 text-center text-cyan-500"></i>
+                    Projetos Especiais
+                </a>
+            </li>
+            <li>
+                <a href="/pages/equipe.html"
+                    class="nav-link flex items-center gap-3 rounded-xl px-4 py-3 text-base font-medium transition hover:bg-cyan-50 hover:text-cyan-700">
+                    <i class="fas fa-users w-5 text-center text-cyan-500"></i>
+                    Equipe
+                </a>
+            </li>
+            <li>
+                <a href="/pages/contato.html"
+                    class="nav-link flex items-center gap-3 rounded-xl px-4 py-3 text-base font-medium transition hover:bg-cyan-50 hover:text-cyan-700">
+                    <i class="fas fa-envelope w-5 text-center text-cyan-500"></i>
+                    Contato
+                </a>
+            </li>
+            <li>
+                <a href="/catalogo/"
+                    class="nav-link flex items-center gap-3 rounded-xl px-4 py-3 text-base font-medium transition hover:bg-cyan-50 hover:text-cyan-700">
+                    <i class="fas fa-boxes w-5 text-center text-cyan-500"></i>
+                    Catálogo
+                </a>
+            </li>
+            <li>
+                <button id="more-toggle"
+                    class="flex w-full items-center justify-between rounded-xl px-4 py-3 text-left text-base font-medium text-gray-800 transition hover:bg-cyan-50"
+                    aria-expanded="false" aria-label="Expandir menu Mais">
+                    <span class="flex items-center gap-3">
+                        <i class="fas fa-ellipsis-h w-5 text-center text-cyan-500"></i>
+                        Mais
+                    </span>
+                    <svg class="h-4 w-4 text-gray-500 transition-transform" fill="none" stroke="currentColor"
+                        viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                    </svg>
+                </button>
+                <ul id="more-menu" class="overflow-hidden pl-4 text-gray-700" role="menu"
+                    style="max-height: 0; opacity: 0; overflow: hidden; transition: max-height 0.3s ease, opacity 0.3s ease;">
+                    <li role="none"><a href="https://blog.suticon.com.br/"
+                            class="flex items-center gap-3 rounded-xl px-4 py-2.5 text-sm transition hover:bg-cyan-50 hover:text-cyan-700"
+                            target="_blank" rel="noopener" role="menuitem"><i class="fas fa-blog w-4 text-cyan-400"></i>
+                            Blog</a></li>
+                    <li role="none"><a href="/loja/index.html"
+                            class="flex items-center gap-3 rounded-xl px-4 py-2.5 text-sm transition hover:bg-cyan-50 hover:text-cyan-700"
+                            role="menuitem"><i class="fas fa-shopping-cart w-4 text-cyan-400"></i> Loja</a></li>
+                    <li role="none"><a href="/apps"
+                            class="flex items-center gap-3 rounded-xl px-4 py-2.5 text-sm transition hover:bg-cyan-50 hover:text-cyan-700"
+                            role="menuitem"><i class="fas fa-mobile-screen-button w-4 text-cyan-400"></i> Apps</a></li>
+                </ul>
+            </li>
+            <li class="mt-4">
+                <a href="https://crm.suticon.com.br/"
+                    class="flex items-center justify-center gap-2 rounded-full bg-cyan-600 px-4 py-3 text-base font-semibold text-white shadow-sm transition hover:bg-cyan-700">
+                    <i class="fas fa-user-circle"></i>
+                    Área do Cliente
+                </a>
+            </li>
+        </ul>
+    </div>
+</nav>

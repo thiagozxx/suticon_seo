@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SUTICON - Softwares e Ferramentas</title>
+
+  <!-- Tailwind v4 and Global Styles -->
+  <link rel="stylesheet" href="/src/output.css">
+  <link rel="stylesheet" href="/assets/css/preloader.css">
+  <link rel="stylesheet" href="/assets/icons/fontawesome/css/all.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="icon" type="image/png" href="/assets/images/favicon/favicon-96x96.png" sizes="96x96" />
+  <link rel="shortcut icon" href="/assets/images/favicon/favicon.ico" />
+
+  <style>
+    .glass-card {
+      background: rgba(255, 255, 255, 0.7);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    .glass-card:hover {
+      background: rgba(255, 255, 255, 0.9);
+      transform: translateY(-5px);
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+    }
+  </style>
+</head>
+
+<body class="bg-gray-50 text-gray-900 antialiased font-['Poppins']">
+
+  <!-- Navbar placeholder -->
+  <div id="navbar"></div>
+
+  <main id="page-body" class="pt-32 pb-20 px-4 min-h-screen">
+    <div class="max-w-7xl mx-auto">
+
+      <!-- Header Section -->
+      <div class="text-center mb-16" data-aos="fade-up">
+        <h1 class="text-4xl md:text-5xl font-extrabold text-gray-900 mb-4">Central de Downloads</h1>
+        <p class="text-lg text-gray-600 max-w-2xl mx-auto">
+          Softwares e ferramentas essenciais para suporte técnico e produtividade, selecionados pela SUTICON.
+        </p>
+        <div class="mt-8 flex justify-center">
+          <div class="w-24 h-1 bg-gradient-to-r from-cyan-500 to-blue-600 rounded-full"></div>
+        </div>
+      </div>
+
+      <!-- Search & Filters -->
+      <div class="mb-12 flex flex-col md:flex-row gap-4 items-center justify-between" data-aos="fade-up">
+        <div class="relative w-full md:w-96">
+          <i class="fas fa-search absolute left-4 top-1/2 -translate-y-1/2 text-gray-400"></i>
+          <input type="text" id="app-search" placeholder="Buscar software..."
+            class="w-full pl-12 pr-4 py-3 rounded-2xl border border-gray-200 focus:ring-4 focus:ring-cyan-500/10 focus:border-cyan-500 outline-none transition">
+        </div>
+        <div class="flex gap-2 overflow-x-auto pb-2 w-full md:w-auto no-scrollbar">
+          <button class="filter-btn active bg-cyan-600 text-white px-6 py-2 rounded-full font-medium transition"
+            data-category="all">Todos</button>
+          <button
+            class="filter-btn bg-white text-gray-600 hover:bg-cyan-50 px-6 py-2 rounded-full border border-gray-100 font-medium transition"
+            data-category="acesso">Acesso Remoto</button>
+          <button
+            class="filter-btn bg-white text-gray-600 hover:bg-cyan-50 px-6 py-2 rounded-full border border-gray-100 font-medium transition"
+            data-category="navegadores">Navegadores</button>
+          <button
+            class="filter-btn bg-white text-gray-600 hover:bg-cyan-50 px-6 py-2 rounded-full border border-gray-100 font-medium transition"
+            data-category="utilitarios">Utilitários</button>
+        </div>
+      </div>
+
+      <!-- App Grid -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8" id="app-grid">
+
+        <!-- UltraVNC -->
+        <div class="app-card glass-card rounded-3xl p-8 flex flex-col items-center text-center" data-category="acesso"
+          data-name="ultravnc">
+          <div
+            class="w-20 h-20 mb-6 bg-white rounded-2xl flex items-center justify-center p-2 shadow-sm border border-gray-50">
+            <img src="logo/UltraVNC.jfif" alt="UltraVNC" class="max-w-full max-h-full object-contain">
+          </div>
+          <h3 class="text-xl font-bold text-gray-900 mb-2">UltraVNC</h3>
+          <p class="text-sm text-gray-500 mb-6 flex-grow">Ferramenta clássica para suporte remoto via rede local ou VNC.
+          </p>
+          <a href="generate_token.php?file=UltraVNC.exe"
+            class="w-full bg-cyan-600 hover:bg-cyan-700 text-white font-bold py-3 px-6 rounded-2xl shadow-lg shadow-cyan-600/20 transition flex items-center justify-center gap-2">
+            <i class="fas fa-download text-sm"></i> Baixar
+          </a>
+        </div>
+
+        <!-- RustDesk -->
+        <div class="app-card glass-card rounded-3xl p-8 flex flex-col items-center text-center" data-category="acesso"
+          data-name="rustdesk">
+          <div
+            class="w-20 h-20 mb-6 bg-white rounded-2xl flex items-center justify-center p-2 shadow-sm border border-gray-50">
+            <img src="logo/Rustdesk.svg.png" alt="RustDesk" class="max-w-full max-h-full object-contain">
+          </div>
+          <h3 class="text-xl font-bold text-gray-900 mb-2">RustDesk</h3>
+          <p class="text-sm text-gray-500 mb-6 flex-grow">Alternativa moderna e rápida ao TeamViewer, código aberto.</p>
+          <a href="generate_token.php?file=RustDesk.exe"
+            class="w-full bg-cyan-600 hover:bg-cyan-700 text-white font-bold py-3 px-6 rounded-2xl shadow-lg shadow-cyan-600/20 transition flex items-center justify-center gap-2">
+            <i class="fas fa-download text-sm"></i> Baixar
+          </a>
+        </div>
+
+        <!-- Chrome -->
+        <div class="app-card glass-card rounded-3xl p-8 flex flex-col items-center text-center"
+          data-category="navegadores" data-name="google chrome">
+          <div
+            class="w-20 h-20 mb-6 bg-white rounded-2xl flex items-center justify-center p-2 shadow-sm border border-gray-50">
+            <img src="logo/chrome.jpeg" alt="Google Chrome" class="max-w-full max-h-full object-contain">
+          </div>
+          <h3 class="text-xl font-bold text-gray-900 mb-2">Google Chrome</h3>
+          <p class="text-sm text-gray-500 mb-6 flex-grow">O navegador mais popular do mundo, rápido e seguro.</p>
+          <a href="generate_token.php?file=ChromeSetup.exe"
+            class="w-full bg-cyan-600 hover:bg-cyan-700 text-white font-bold py-3 px-6 rounded-2xl shadow-lg shadow-cyan-600/20 transition flex items-center justify-center gap-2">
+            <i class="fas fa-download text-sm"></i> Baixar
+          </a>
+        </div>
+
+        <!-- Firefox -->
+        <div class="app-card glass-card rounded-3xl p-8 flex flex-col items-center text-center"
+          data-category="navegadores" data-name="firefox">
+          <div
+            class="w-20 h-20 mb-6 bg-white rounded-2xl flex items-center justify-center p-2 shadow-sm border border-gray-50">
+            <img src="logo/firefox.jpeg" alt="Firefox" class="max-w-full max-h-full object-contain">
+          </div>
+          <h3 class="text-xl font-bold text-gray-900 mb-2">Firefox</h3>
+          <p class="text-sm text-gray-500 mb-6 flex-grow">Navegador focado em privacidade e liberdade.</p>
+          <a href="generate_token.php?file=Firefox Installer.exe"
+            class="w-full bg-cyan-600 hover:bg-cyan-700 text-white font-bold py-3 px-6 rounded-2xl shadow-lg shadow-cyan-600/20 transition flex items-center justify-center gap-2">
+            <i class="fas fa-download text-sm"></i> Baixar
+          </a>
+        </div>
+
+        <!-- Java -->
+        <div class="app-card glass-card rounded-3xl p-8 flex flex-col items-center text-center"
+          data-category="utilitarios" data-name="java">
+          <div
+            class="w-20 h-20 mb-6 bg-white rounded-2xl flex items-center justify-center p-2 shadow-sm border border-gray-50">
+            <img src="logo/java.png" alt="Java" class="max-w-full max-h-full object-contain p-2">
+          </div>
+          <h3 class="text-xl font-bold text-gray-900 mb-2">Java JRE</h3>
+          <p class="text-sm text-gray-500 mb-6 flex-grow">Ambiente de execução necessário para diversos sistemas
+            legados.</p>
+          <a href="generate_token.php?file=jre-8u461.exe"
+            class="w-full bg-cyan-600 hover:bg-cyan-700 text-white font-bold py-3 px-6 rounded-2xl shadow-lg shadow-cyan-600/20 transition flex items-center justify-center gap-2">
+            <i class="fas fa-download text-sm"></i> Baixar
+          </a>
+        </div>
+
+        <!-- OpenVPN -->
+        <div class="app-card glass-card rounded-3xl p-8 flex flex-col items-center text-center"
+          data-category="utilitarios" data-name="openvpn">
+          <div
+            class="w-20 h-20 mb-6 bg-white rounded-2xl flex items-center justify-center p-2 shadow-sm border border-gray-50">
+            <img src="logo/openvpn.png" alt="OpenVPN" class="max-w-full max-h-full object-contain">
+          </div>
+          <h3 class="text-xl font-bold text-gray-900 mb-2">OpenVPN</h3>
+          <p class="text-sm text-gray-500 mb-6 flex-grow">Cliente para conexões VPN seguras e profissionais.</p>
+          <a href="generate_token.php?file=OpenVPN-2.6.14.msi"
+            class="w-full bg-cyan-600 hover:bg-cyan-700 text-white font-bold py-3 px-6 rounded-2xl shadow-lg shadow-cyan-600/20 transition flex items-center justify-center gap-2">
+            <i class="fas fa-download text-sm"></i> Baixar
+          </a>
+        </div>
+
+        <!-- Winrar -->
+        <div class="app-card glass-card rounded-3xl p-8 flex flex-col items-center text-center"
+          data-category="utilitarios" data-name="winrar">
+          <div
+            class="w-20 h-20 mb-6 bg-white rounded-2xl flex items-center justify-center p-2 shadow-sm border border-gray-50">
+            <img src="logo/winrar.jfif" alt="Winrar" class="max-w-full max-h-full object-contain">
+          </div>
+          <h3 class="text-xl font-bold text-gray-900 mb-2">Winrar</h3>
+          <p class="text-sm text-gray-500 mb-6 flex-grow">O melhor compactador e descompactador de arquivos.</p>
+          <a href="generate_token.php?file=winrar-x64-713br.exe"
+            class="w-full bg-cyan-600 hover:bg-cyan-700 text-white font-bold py-3 px-6 rounded-2xl shadow-lg shadow-cyan-600/20 transition flex items-center justify-center gap-2">
+            <i class="fas fa-download text-sm"></i> Baixar
+          </a>
+        </div>
+
+        <!-- Teracopy -->
+        <div class="app-card glass-card rounded-3xl p-8 flex flex-col items-center text-center"
+          data-category="utilitarios" data-name="teracopy">
+          <div
+            class="w-20 h-20 mb-6 bg-white rounded-2xl flex items-center justify-center p-2 shadow-sm border border-gray-50">
+            <img src="logo/Teracopy.jfif" alt="Teracopy" class="max-w-full max-h-full object-contain">
+          </div>
+          <h3 class="text-xl font-bold text-gray-900 mb-2">Teracopy</h3>
+          <p class="text-sm text-gray-500 mb-6 flex-grow">Acelere e valide suas transferências de arquivos com
+            segurança.</p>
+          <a href="generate_token.php?file=teracopy.exe"
+            class="w-full bg-cyan-600 hover:bg-cyan-700 text-white font-bold py-3 px-6 rounded-2xl shadow-lg shadow-cyan-600/20 transition flex items-center justify-center gap-2">
+            <i class="fas fa-download text-sm"></i> Baixar
+          </a>
+        </div>
+
+      </div>
+
+      <!-- No Results -->
+      <div id="no-results" class="hidden text-center py-20">
+        <div class="inline-flex items-center justify-center w-20 h-20 bg-gray-100 rounded-full mb-6">
+          <i class="fas fa-search text-gray-400 text-2xl"></i>
+        </div>
+        <h3 class="text-xl font-bold text-gray-900 mb-2">Nenhum software encontrado</h3>
+        <p class="text-gray-500">Tente ajustar sua busca ou mudar o filtro.</p>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Footer placeholder -->
+  <div id="footer"></div>
+
+  <!-- Scripts -->
+  <script src="/assets/js/main.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      AOS.init({ duration: 800, once: true });
+
+      const searchInput = document.getElementById('app-search');
+      const filterBtns = document.querySelectorAll('.filter-btn');
+      const appCards = document.querySelectorAll('.app-card');
+      const noResults = document.getElementById('no-results');
+
+      function filterApps() {
+        const query = searchInput.value.toLowerCase();
+        const category = document.querySelector('.filter-btn.active').dataset.category;
+        let visibleCount = 0;
+
+        appCards.forEach(card => {
+          const name = card.dataset.name.toLowerCase();
+          const cat = card.dataset.category;
+          const matchesSearch = name.includes(query);
+          const matchesCategory = category === 'all' || cat === category;
+
+          if (matchesSearch && matchesCategory) {
+            card.classList.remove('hidden');
+            visibleCount++;
+          } else {
+            card.classList.add('hidden');
+          }
+        });
+
+        noResults.classList.toggle('hidden', visibleCount > 0);
+      }
+
+      searchInput.addEventListener('input', filterApps);
+
+      filterBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          filterBtns.forEach(b => {
+            b.classList.remove('active', 'bg-cyan-600', 'text-white');
+            b.classList.add('bg-white', 'text-gray-600');
+          });
+          btn.classList.add('active', 'bg-cyan-600', 'text-white');
+          btn.classList.remove('bg-white', 'text-gray-600');
+          filterApps();
+        });
+      });
+    });
+  </script>
+</body>
+
+</html>

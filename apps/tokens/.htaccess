@@ -1,0 +1,6 @@
+RewriteEngine On
+
+# Permite apenas se o referer for suticon.com.br
+RewriteCond %{HTTP_REFERER} !^https://suticon\.com\.br/.*$ [NC]
+RewriteCond %{HTTP_REFERER} !^$
+RewriteRule \.(exe|zip|msi|pdf)$ - [F,L]

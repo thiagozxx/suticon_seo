@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /assets/php/
+Sitemap: https://suticon.com.br/sitemap.xml

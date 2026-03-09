@@ -1,0 +1,16 @@
+# catalogo/uploads/.htaccess
+# Protege a pasta de uploads: impede execução de PHP e listagem de arquivos
+
+Options -Indexes
+
+# Bloqueia execução de scripts PHP enviados como uploads
+<FilesMatch "\.(php|phtml|php3|php4|php5|php7|phar|shtml)$">
+    Order allow,deny
+    Deny from all
+</FilesMatch>
+
+# Permite apenas arquivos de imagem
+<FilesMatch "\.(jpg|jpeg|png|gif|webp|svg)$">
+    Order deny,allow
+    Allow from all
+</FilesMatch>
